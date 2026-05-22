@@ -1,0 +1,6 @@
+{
+  "name": "FA Vision",
+  "description": "FA Vision Enterprise Storefront: Premium modern furniture for home, office, and school solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
